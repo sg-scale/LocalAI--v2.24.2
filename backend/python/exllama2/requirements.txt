@@ -1,4 +1,4 @@
-grpcio==1.68.1
+grpcio==1.86.0
 protobuf
 certifi
 wheel
